@@ -53,7 +53,7 @@
       "status": "held",
       "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/R0809teireikai.pdf",
       "sort_order": 5,
-      "summary": "2026年9月3日から18日まで開かれ、議案等18件を議決しました。保育所条例改正は賛成10・反対2、一般会計補正予算は賛成8・反対3、歯科保健の請願と意見書は賛成7・反対4で採択・可決されました。一般質問は5人で、答弁要旨は議会だより188号掲載分ですが本文の転記がまだのため目視転記待ちです。"
+      "summary": "2026年9月3日から18日まで開かれ、議案等18件を議決しました。保育所条例改正は賛成10・反対2、一般会計補正予算は賛成8・反対3、歯科保健の請願と意見書は賛成7・反対4で採択・可決されました。一般質問は5人で、答弁要旨は議会だより188号から収録しています。"
     },
     {
       "id": "r8-december",
@@ -1214,6 +1214,146 @@
       "summary": "「美浜町固定資産評価員の選任について」（同意第4号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「同意（賛成10・反対0）」です。公式資料（美浜町公式サイト）に基づきます。",
       "body": "「美浜町固定資産評価員の選任について」（同意第4号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「同意（賛成10・反対0）」です。公式資料（美浜町公式サイト）に基づきます。",
       "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/R0812teireikai.pdf"
+    },
+    {
+      "bill_id": "mihama-r8-april-extra-01",
+      "level": "detailed",
+      "summary": "報告第3号「専決処分事項の報告について」は、令和8年第2回臨時会（4月21日）で報告済みとなりました。議決はありません。",
+      "body": "2026年4月21日に開かれた令和8年第2回臨時会では、専決処分による条例改正3件、工事請負契約1件、補正予算1件が町長から提出され、委員会付託を省略して即日審議・採決されました。本件はそのうちの報告1件で、議会だよりNo.187（2026年8月1日発行）に掲載されています。報告のため採決は行われていません。",
+      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/5/R0804_gian.pdf"
+    },
+    {
+      "bill_id": "mihama-r8-april-extra-02",
+      "level": "detailed",
+      "summary": "承認第2号は、美浜町税条例の一部改正に関する専決処分の報告承認で、全員賛成で承認されました。",
+      "body": "町長が専決処分した美浜町税条例の一部改正について、2026年4月21日の第2回臨時会で報告承認を求められ、全員賛成で承認されました。同臨時会では条例改正3件の専決処分がまとめて審議され、いずれも全員賛成でした。議会だよりNo.187に掲載されています。",
+      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/187202608.pdf"
+    },
+    {
+      "bill_id": "mihama-r8-april-extra-03",
+      "level": "detailed",
+      "summary": "承認第3号は、美浜町都市計画税条例の一部改正に関する専決処分の報告承認で、全員賛成で承認されました。",
+      "body": "町長が専決処分した美浜町都市計画税条例の一部改正について、2026年4月21日の第2回臨時会で報告承認を求められ、全員賛成で承認されました。同臨時会では条例改正3件の専決処分がまとめて審議され、いずれも全員賛成でした。議会だよりNo.187に掲載されています。",
+      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/187202608.pdf"
+    },
+    {
+      "bill_id": "mihama-r8-april-extra-04",
+      "level": "detailed",
+      "summary": "承認第4号は、美浜町国民健康保険税条例の一部改正に関する専決処分の報告承認で、全員賛成で承認されました。",
+      "body": "町長が専決処分した美浜町国民健康保険税条例の一部改正について、2026年4月21日の第2回臨時会で報告承認を求められ、全員賛成で承認されました。同臨時会では条例改正3件の専決処分がまとめて審議され、いずれも全員賛成でした。議会だよりNo.187に掲載されています。",
+      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/187202608.pdf"
+    },
+    {
+      "bill_id": "mihama-r8-april-extra-05",
+      "level": "detailed",
+      "summary": "議案第36号は、町道奥田・河和線（旧ひえぞ橋）道路改良工事の請負契約締結で、全員賛成で可決されました。",
+      "body": "町道奥田・河和線（旧ひえぞ橋）の道路改良工事（週休2日）の請負契約締結について、2026年4月21日の第2回臨時会で即日審議され、全員賛成で可決されました。議会だよりNo.187に掲載されています。",
+      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/187202608.pdf"
+    },
+    {
+      "bill_id": "mihama-r8-april-extra-06",
+      "level": "detailed",
+      "summary": "議案第37号は、令和8年度美浜町一般会計補正予算（第1号）で、全員賛成で可決されました。",
+      "body": "令和8年度一般会計補正予算（第1号）は、2026年4月21日の第2回臨時会で即日審議され、全員賛成で可決されました。議会だよりNo.187に掲載されています。",
+      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/187202608.pdf"
+    },
+    {
+      "bill_id": "mihama-r8-june-01",
+      "level": "detailed",
+      "summary": "報告第4号「令和7年度美浜町一般会計継続費逓次繰越しについて」は6月定例会で報告済みとなりました。議決はありません。",
+      "body": "令和8年第2回定例会（2026年6月3日〜18日）の議案及び結果一覧表に掲載された報告案件です。継続費の逓次繰越しに関する報告で、採決は行われていません。同定例会で採決した全件は賛成11・反対0で、意見が分かれた案件はありませんでした。",
+      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/R0806teireikai.pdf"
+    },
+    {
+      "bill_id": "mihama-r8-june-02",
+      "level": "detailed",
+      "summary": "報告第5号「令和7年度美浜町一般会計繰越明許費について」は6月定例会で報告済みとなりました。議決はありません。",
+      "body": "令和8年第2回定例会（2026年6月3日〜18日）の議案及び結果一覧表に掲載された報告案件です。繰越明許費に関する報告で、採決は行われていません。同定例会で採決した全件は賛成11・反対0でした。",
+      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/R0806teireikai.pdf"
+    },
+    {
+      "bill_id": "mihama-r8-june-03",
+      "level": "detailed",
+      "summary": "報告第6号「令和7年度美浜町一般会計事故繰越しについて」は6月定例会で報告済みとなりました。議決はありません。",
+      "body": "令和8年第2回定例会（2026年6月3日〜18日）の議案及び結果一覧表に掲載された報告案件です。事故繰越しに関する報告で、採決は行われていません。同定例会で採決した全件は賛成11・反対0でした。",
+      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/R0806teireikai.pdf"
+    },
+    {
+      "bill_id": "mihama-r8-june-04",
+      "level": "detailed",
+      "summary": "報告第7号「令和7年度美浜町水道事業会計予算の繰越しについて」は6月定例会で報告済みとなりました。議決はありません。",
+      "body": "令和8年第2回定例会（2026年6月3日〜18日）の議案及び結果一覧表に掲載された報告案件です。水道事業会計予算の繰越しに関する報告で、採決は行われていません。同定例会で採決した全件は賛成11・反対0でした。",
+      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/R0806teireikai.pdf"
+    },
+    {
+      "bill_id": "mihama-r8-june-05",
+      "level": "detailed",
+      "summary": "諮問第1号「美浜町人権擁護委員の候補者の推薦について」は、6月11日に答申・異議なしとなりました。",
+      "body": "令和8年第2回定例会（2026年6月3日〜18日）で諮問され、6月11日に異議なしで答申されました。議案及び結果一覧表に掲載されています。同定例会で採決した全件は賛成11・反対0で、意見が分かれた案件はありませんでした。",
+      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/R0806teireikai.pdf"
+    },
+    {
+      "bill_id": "mihama-r8-june-06",
+      "level": "detailed",
+      "summary": "議案第38号は、美浜町運動公園の整備事業に関する令和8年度委託業務協定書の締結で、6月11日に賛成11・反対0で可決されました。",
+      "body": "美浜町運動公園の整備事業に関する令和8年度委託業務協定書の締結について、令和8年第2回定例会で6月11日に採決され、賛成11・反対0で原案可決されました。議案及び結果一覧表に掲載されています。",
+      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/R0806teireikai.pdf"
+    },
+    {
+      "bill_id": "mihama-r8-june-07",
+      "level": "detailed",
+      "summary": "議案第39号は、美浜町消防団員等公務災害補償条例の一部改正で、6月18日に賛成11・反対0で可決されました。",
+      "body": "美浜町消防団員等公務災害補償条例の一部を改正する条例について、令和8年第2回定例会の最終日6月18日に採決され、賛成11・反対0で原案可決されました。議案及び結果一覧表に掲載されています。",
+      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/R0806teireikai.pdf"
+    },
+    {
+      "bill_id": "mihama-r8-june-08",
+      "level": "detailed",
+      "summary": "議案第40号は、美浜町印鑑の登録及び証明に関する条例の一部改正で、6月18日に賛成11・反対0で可決されました。",
+      "body": "美浜町印鑑の登録及び証明に関する条例の一部を改正する条例について、令和8年第2回定例会の最終日6月18日に採決され、賛成11・反対0で原案可決されました。議案及び結果一覧表に掲載されています。",
+      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/R0806teireikai.pdf"
+    },
+    {
+      "bill_id": "mihama-r8-june-09",
+      "level": "detailed",
+      "summary": "議案第41号は、美浜町介護保険条例の一部改正で、6月18日に賛成11・反対0で可決されました。",
+      "body": "美浜町介護保険条例の一部を改正する条例について、令和8年第2回定例会の最終日6月18日に採決され、賛成11・反対0で原案可決されました。議案及び結果一覧表に掲載されています。",
+      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/R0806teireikai.pdf"
+    },
+    {
+      "bill_id": "mihama-r8-june-10",
+      "level": "detailed",
+      "summary": "議案第42号は、美浜町都市公園条例の一部改正で、6月18日に賛成11・反対0で可決されました。",
+      "body": "美浜町都市公園条例の一部を改正する条例について、令和8年第2回定例会の最終日6月18日に採決され、賛成11・反対0で原案可決されました。議案及び結果一覧表に掲載されています。",
+      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/R0806teireikai.pdf"
+    },
+    {
+      "bill_id": "mihama-r8-june-11",
+      "level": "detailed",
+      "summary": "議案第43号は、令和8年度美浜町一般会計補正予算（第2号）で、6月18日に賛成11・反対0で可決されました。",
+      "body": "令和8年度一般会計補正予算（第2号）は、令和8年第2回定例会の最終日6月18日に採決され、賛成11・反対0で原案可決されました。議案及び結果一覧表に掲載されています。",
+      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/R0806teireikai.pdf"
+    },
+    {
+      "bill_id": "mihama-r8-june-12",
+      "level": "detailed",
+      "summary": "議案第44号は、令和8年度美浜町介護保険特別会計補正予算（第1号）で、6月18日に賛成11・反対0で可決されました。",
+      "body": "令和8年度介護保険特別会計補正予算（第1号）は、令和8年第2回定例会の最終日6月18日に採決され、賛成11・反対0で原案可決されました。議案及び結果一覧表に掲載されています。",
+      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/R0806teireikai.pdf"
+    },
+    {
+      "bill_id": "mihama-r8-june-13",
+      "level": "detailed",
+      "summary": "議案第45号は、美浜町役場冷温水発生機更新工事請負契約の締結で、6月18日に賛成11・反対0で可決されました。",
+      "body": "美浜町役場冷温水発生機更新工事の請負契約締結について、令和8年第2回定例会の最終日6月18日に採決され、賛成11・反対0で原案可決されました。議案及び結果一覧表に掲載されています。",
+      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/R0806teireikai.pdf"
+    },
+    {
+      "bill_id": "mihama-r8-june-14",
+      "level": "detailed",
+      "summary": "議案第46号は、体育館空調設備設置工事（週休2日）請負契約の締結で、6月18日に賛成11・反対0で可決されました。",
+      "body": "体育館空調設備設置工事（週休2日）の請負契約締結について、令和8年第2回定例会の最終日6月18日に採決され、賛成11・反対0で原案可決されました。議案及び結果一覧表に掲載されています。",
+      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/R0806teireikai.pdf"
     }
   ],
   "general_questions": [
@@ -1319,7 +1459,7 @@
         "美浜町の人口減少対策について",
         "美浜町の道路について"
       ],
-      "answer_summary": null,
+      "answer_summary": "議会だより188号によると、人口2万人割れについて町は「大変残念なことだととらえています」と答え、企業誘致による働き場の確保や若い世代の定住に向けた施策を進めるとしました。生活道路については、道路内に民地が存在する箇所について関係者と協議しながら対応する趣旨の答弁でした。",
       "notice_only": false,
       "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/188202611_2.pdf",
       "sort_order": 1
@@ -1332,7 +1472,7 @@
         "災害時の受援体制について",
         "避難所について"
       ],
-      "answer_summary": null,
+      "answer_summary": "議会だより188号によると、災害時の受援体制について町は昨年度「受援計画」を策定し、応援職員の受け入れや物的支援の仕分け等の体制を整えたと答えました。避難所については、運営委員会の設置や自主防災会への運営移行、女性の参画を進めていく趣旨の答弁でした。",
       "notice_only": false,
       "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/188202611_2.pdf",
       "sort_order": 2
@@ -1345,7 +1485,7 @@
         "税収アップと人口増加の施策及び事業について",
         "「津波警報」が発令された時の避難場所について"
       ],
-      "answer_summary": null,
+      "answer_summary": "議会だより188号によると、税収と人口を増やす施策について町は地域産業クラスター事業を計画していると答え、企業集積による法人税・固定資産税の増収と若者の定住を狙うとしました。津波警報発令時の避難場所については、避難タワーの必要性を被害想定等を踏まえて検討する趣旨の答弁でした。",
       "notice_only": false,
       "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/188202611_2.pdf",
       "sort_order": 3
@@ -1361,7 +1501,7 @@
         "漁業の被害について",
         "町制70周年事業について"
       ],
-      "answer_summary": null,
+      "answer_summary": "議会だより188号によると、保育所の統廃合について町は令和9年度4月から合併すると答え、入所児童数の減少や保育士確保の難しさ、園舎の老朽化を理由に挙げ、延期は考えていないとしました。物価高騰生活応援クーポン券は順調に利用され、漁業被害・密漁対策は関係機関と連携して行う旨の答弁でした。",
       "notice_only": false,
       "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/188202611_2.pdf",
       "sort_order": 4
@@ -1375,7 +1515,7 @@
         "高齢者の外出支援の拡充について",
         "第10期介護保険事業計画について"
       ],
-      "answer_summary": null,
+      "answer_summary": "議会だより188号によると、保育所再編について町は保護者の思いを重く受け止めるとしつつ、園児数減少による合同保育を解消するため統廃合を進めると答えました。高齢者の外出支援の拡充や第10期介護保険事業計画における介護保険料の引下げについては、基金残高などを踏まえて検討する趣旨の答弁でした。",
       "notice_only": false,
       "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/188202611_2.pdf",
       "sort_order": 5
